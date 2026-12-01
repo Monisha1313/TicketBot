@@ -1,0 +1,80 @@
+[
+  {
+    "id": "E001",
+    "name": "Ancient Civilizations",
+    "tags": [
+      "history",
+      "archaeology"
+    ],
+    "duration_minutes": 45,
+    "location": "Hall A, Ground Floor",
+    "description": "Journey through Mesopotamia, Egypt, and the Indus Valley. Marvel at 3000-year-old artefacts including seals, pottery, and manuscripts that shaped human civilisation."
+  },
+  {
+    "id": "E002",
+    "name": "Space & Cosmos",
+    "tags": [
+      "science",
+      "astronomy"
+    ],
+    "duration_minutes": 60,
+    "location": "Hall B, Ground Floor",
+    "description": "Explore the universe through interactive displays on black holes, Mars missions, and our solar system. Walk through a scale model of the cosmos."
+  },
+  {
+    "id": "E003",
+    "name": "Biodiversity Wonders",
+    "tags": [
+      "nature",
+      "wildlife"
+    ],
+    "duration_minutes": 40,
+    "location": "Hall C, First Floor",
+    "description": "Discover India's extraordinary biodiversity through rare specimens, live demonstrations, and immersive habitat recreations of ecosystems from the Himalayas to the ocean."
+  },
+  {
+    "id": "E004",
+    "name": "Modern Art Gallery",
+    "tags": [
+      "art",
+      "sculpture"
+    ],
+    "duration_minutes": 50,
+    "location": "Hall D, First Floor",
+    "description": "A curated collection of post-independence Indian art spanning painting, sculpture, and installation. Features rotating exhibitions from emerging and established artists."
+  },
+  {
+    "id": "E005",
+    "name": "Kids Discovery Zone",
+    "tags": [
+      "kids",
+      "children",
+      "interactive"
+    ],
+    "duration_minutes": 60,
+    "location": "Hall E, Ground Floor",
+    "description": "A fully interactive learning space designed for children under 12. Hands-on science experiments, storytelling sessions, and build-your-own exhibit challenges."
+  },
+  {
+    "id": "E006",
+    "name": "Freedom Struggle",
+    "tags": [
+      "history",
+      "indian history"
+    ],
+    "duration_minutes": 35,
+    "location": "Hall F, Second Floor",
+    "description": "Rare artefacts, personal letters, and photographs from India's independence movement. Walk through key moments from 1857 to 1947 in vivid historical detail."
+  },
+  {
+    "id": "E007",
+    "name": "Robotics & AI Lab",
+    "tags": [
+      "technology",
+      "engineering"
+    ],
+    "duration_minutes": 55,
+    "location": "Hall G, Second Floor",
+    "description": "Live robot demonstrations, AI kiosks you can interact with, and exhibits tracing the history of computing from the abacus to large language models."
+  }
+]
